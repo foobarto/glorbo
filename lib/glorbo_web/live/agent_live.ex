@@ -1296,8 +1296,7 @@ defmodule GlorboWeb.AgentLive do
 
               <p :if={@memory.files == []} class="gl-agent-memory__empty gl-muted">
                 No memories yet. The agent writes them by dropping
-                <code>&lt;type&gt;_&lt;topic&gt;.md</code>
-                files into its outbox.
+                <code>&lt;type&gt;_&lt;topic&gt;.md</code> files into its outbox.
               </p>
 
               <div :if={@memory.index && @memory.index != ""} class="gl-agent-memory__index">
@@ -1539,8 +1538,7 @@ defmodule GlorboWeb.AgentLive do
               <p :if={not @detail.budget.tracked?} class="gl-muted gl-budget-untracked">
                 Provider <span class="gl-accent">{@detail.provider}</span>
                 has <code>usage_parser = "none"</code>. Agent opted in via
-                <code>allow_untracked_budget: true</code>
-                in AGENT.md.
+                <code>allow_untracked_budget: true</code> in AGENT.md.
               </p>
             </div>
           </section>

@@ -103,8 +103,7 @@ defmodule GlorboWeb.Components.Topbar do
         overview · <kbd>g</kbd><kbd>c</kbd>
         chat · <kbd>g</kbd><kbd>k</kbd>
         kanban · <kbd>g</kbd><kbd>a</kbd>
-        audit · <kbd>g</kbd><kbd>b</kbd>
-        dump
+        audit · <kbd>g</kbd><kbd>b</kbd> dump
       </span>
       <span class="gl-topbar__sep" aria-hidden="true">│</span>
       <button

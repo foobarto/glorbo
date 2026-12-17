@@ -853,8 +853,7 @@ defmodule GlorboWeb.CompanyLive do
             <p class="gl-muted" style="font-size: 11px;">
               Creates <code>agents/&lt;slug&gt;/</code>
               with <code>AGENT.md</code>, <code>inbox/</code>, <code>outbox/</code>, <code>workspace/</code>. Edit
-              <code>AGENT.md</code>
-              afterward to refine
+              <code>AGENT.md</code> afterward to refine
               permissions and heartbeat.
             </p>
           </div>
@@ -923,8 +922,7 @@ defmodule GlorboWeb.CompanyLive do
               Creates <code>projects/&lt;slug&gt;/</code>
               with <code>project.md</code>, <code>tasks/</code>, <code>attachments/</code>, and
               <code>history/</code>
-              scaffolding. Add tasks via <strong>+ new task</strong>
-              on the Kanban board.
+              scaffolding. Add tasks via <strong>+ new task</strong> on the Kanban board.
             </p>
           </div>
 

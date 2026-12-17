@@ -146,8 +146,7 @@ defmodule GlorboWeb.TaskChainLive do
         · {drift_copy(@drift)}
         <p class="gl-muted">
           The task's <code>handoff_chain:</code>
-          frontmatter and the <code>task.reassign</code>
-          audit events disagree. Compare
+          frontmatter and the <code>task.reassign</code> audit events disagree. Compare
           below to find the gap.
         </p>
       </aside>
