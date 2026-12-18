@@ -193,8 +193,7 @@ defmodule GlorboWeb.OverviewLive do
           <li>Press <kbd>⌘K</kbd> / <kbd>CtrlK</kbd> for the command palette.</li>
           <li>
             Inside a company page, use <strong>+ new agent</strong>
-            to scaffold one (or <code>glorbo new agent &lt;co&gt;/&lt;slug&gt;</code>
-            from the CLI).
+            to scaffold one (or <code>glorbo new agent &lt;co&gt;/&lt;slug&gt;</code> from the CLI).
           </li>
         </ul>
       </aside>
@@ -261,8 +260,7 @@ defmodule GlorboWeb.OverviewLive do
               Creates <code>{GlorboWeb.LiveHelpers.display_base()}/companies/&lt;slug&gt;/</code>
               with <code>company.md</code>, <code>agents/</code>, <code>projects/</code>, <code>channels/</code>,
               <code>audit/</code>
-              scaffolding. You can edit <code>company.md</code>
-              afterward.
+              scaffolding. You can edit <code>company.md</code> afterward.
             </p>
           </div>
 
