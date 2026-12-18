@@ -135,18 +135,10 @@ defmodule Glorbo.MixProject do
       # are declared solely to bar the vulnerable versions OSV/OpenSSF
       # Scorecard flagged against mix.lock.
       #
-      # mint < 1.9.0 — four EEF advisories: HTTP/1 request-line CRLF
-      # injection (EEF-CVE-2026-48861), HTTP/1 response smuggling via
-      # lenient Content-Length parsing (EEF-CVE-2026-49753), and two
-      # HTTP/2 client-memory DoS vectors — unbounded PUSH_PROMISE growth
-      # (EEF-CVE-2026-48862) and a CONTINUATION flood (EEF-CVE-2026-49754).
-      # Those were fixed in 1.9.0. EEF-CVE-2026-56810, an unbounded
-      # chunked-response allocation, raises the current floor to 1.9.1;
-      # finch only requires `~> 1.8`, so pin it here.
-      {:mint, "~> 1.9.1"},
-      # hpax 1.0.3 has unbounded HPACK integer decoding
-      # (EEF-CVE-2026-58226). Bandit and Mint both allow it transitively.
-      {:hpax, "~> 1.0.4"},
+      # Mint 1.12.0 and HPAX 1.1.1 are the floors for the latest Hex
+      # advisories, including EEF-CVE-2026-144982 and EEF-CVE-2026-144493.
+      {:mint, "~> 1.12.0"},
+      {:hpax, "~> 1.1.1"},
       # req < 0.6.1 — decompression-bomb DoS via auto-decoded
       # compressed/archive bodies (EEF-CVE-2026-49755, fixed 0.6.1) and
       # multipart header injection via unescaped name/filename/content_type
@@ -167,9 +159,8 @@ defmodule Glorbo.MixProject do
       # pre-built `priv/static/assets/` from `mix assets.deploy`).
       {:esbuild, "~> 0.10", runtime: Mix.env() == :dev},
       # Markdown renderer for channel message bodies (UI-SPEC chat profile).
-      # 0.13.3 pulls the hardened native renderer and closes the 2026 parser,
-      # URL-scheme, recursion, allocation, and native-memory advisories.
-      {:mdex, "~> 0.13.3"},
+      # 0.15.0 includes the Native renderer fixes flagged by Hex audit.
+      {:mdex, "~> 0.15.0"},
       {:mdex_gfm, "~> 0.2.0"},
       # Allowlist HTML sanitizer for markdown output — MDEx has no
       # built-in sanitization; caller must sanitize.
